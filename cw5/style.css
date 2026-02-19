@@ -1,0 +1,47 @@
+body
+{
+    font-family: Arial;
+}
+
+
+img
+{
+    padding: 20px;
+    display: block;
+}
+
+
+aside
+{
+    background-color: blueviolet;
+    width: 350px;
+    float: left;
+  
+
+}
+
+
+article
+{
+    background-color: aliceblue;
+    width: 500px;
+    float: right;
+}
+
+
+section
+{
+    background-color: aquamarine;
+}
+
+
+footer
+{
+    clear: both;
+    margin-top: 10px;
+    float: right;
+}
+
+main{
+    display: flex;
+}

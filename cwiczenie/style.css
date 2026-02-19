@@ -1,0 +1,15 @@
+article {
+    width: 600px;
+    height: 300px;
+    background-color: #C6DE89;
+    position: relative;
+}
+
+section {
+    position: absolute;
+    background-color: steelblue;
+    top: 25px;
+    left: 100px;
+    right: 50px;
+    bottom: 75px;
+}

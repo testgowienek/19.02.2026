@@ -1,0 +1,18 @@
+#A{
+    z-index: 100;
+    position: absolute;
+    top: 175px;
+    left: 200px;
+}
+#B{
+    z-index: 5;
+    position: absolute;
+    top: 275px;
+    left: 100px;
+}
+#C{
+    z-index: 1;
+    position: absolute;
+    top: 325px;
+    left: 250px;
+}
